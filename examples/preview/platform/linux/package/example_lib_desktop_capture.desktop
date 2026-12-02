@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Lib-DesktopCapture Preview
+Exec=example_lib_desktop_capture
+Icon=example_lib_desktop_capture
+Categories=Utility;
+Terminal=false
